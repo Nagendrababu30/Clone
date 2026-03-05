@@ -1,0 +1,158 @@
+body {
+    margin: 0px;
+    background-color: white;
+}
+
+.primary {
+    color: #333333;
+}
+
+.secondary {
+    color: #333333;
+}
+
+.white {
+    color: white;
+}
+
+.bg-primary {
+    background-color: white;
+}
+
+.bg-secondary {
+    background-color: #EB4E62;
+}
+
+.desktop-header {
+    max-width: 1220px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 30px 0px 30px;
+    position: relative;
+}
+
+.header-primary {
+    display: flex;
+    gap: 20px;
+}
+
+.header-secondary {
+    display: flex;
+    gap: 35px;
+}
+
+.btn {
+    color: white;
+    padding: 0px 20px;
+    border: 1px solid #EB4E62;
+    border-radius: 5px;
+    transform: translateY(-5px);
+}
+
+.search {
+    width: 500px;
+    padding-left: 30px;
+}
+
+.search-bar {
+    position: absolute;
+    top: 37px;
+    left: 212px;
+}
+
+.icon {
+    font-size: 1.8rem;
+    transform: translateY(-5px);
+}
+
+.mobile-header-primary {
+    display: none;
+}
+
+.mobile-header-secondary {
+    display: none;
+}
+
+@media screen and (max-width: 700px) {
+    .mobile-header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .mobile-header-primary {
+        display: block;
+    }
+
+    .mobile-header-secondary {
+        display: block;
+    }
+}
+
+@media (min-width:701px) and (max-width:850px) {}
+
+@media (min-width:851px) and (max-width:1050px) {
+    .search{
+        width: 450px;
+        padding-right: 5px;
+    }
+}
+
+@media (min-width:1501px) {
+    body {
+        display: flex;
+        justify-content: center;
+        /* align-items: center; */
+    }
+
+    .desktop-header {
+        max-width: 1200px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        padding: 30px 0px 0px 30px;
+        position: relative;
+    }
+
+    .header-primary {
+        display: flex;
+        gap: 20px;
+    }
+
+    .header-secondary {
+        display: flex;
+        gap: 35px;
+    }
+
+    .btn {
+        color: white;
+        padding: 0px 20px;
+        border: 1px solid #EB4E62;
+        border-radius: 5px;
+        transform: translateY(-5px);
+    }
+
+    .search {
+        width: 500px;
+        padding-left: 30px;
+    }
+
+    .search-bar {
+        position: absolute;
+        top: 37px;
+        left: 212px;
+    }
+
+    .icon {
+        font-size: 1.8rem;
+        transform: translateY(-5px);
+    }
+
+    .mobile-header-primary {
+        display: none;
+    }
+
+    .mobile-header-secondary {
+        display: none;
+    }
+}
